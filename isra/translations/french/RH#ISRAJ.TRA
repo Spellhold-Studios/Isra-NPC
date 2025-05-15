@@ -38,7 +38,7 @@
 @37   = ~Mais je ne souhaite pas vous distraire de ce qui risque d'être une tâche éprouvante. Peut-être devrions-nous penser à la piste qui se trouve devant nous.~
 @38   = ~Excusez-moi... êtes-vous Dame Isra Ghadir ?~
 @39   = ~Je le suis. Comment puis-je vous aider ?~
-@40   = ~J'ai un message pour vous de la part de Sir Evendur Crytrapper.~
+@40   = ~J'ai un message pour vous de la part de Sir Evendur Piègelarme.~
 @41   = ~Oh, bien sûr. Mes remerciements.~
 @42   = ~Il semblerait que j'aie reçu pour instruction de rester à vos côtés, mon seigneur, si vous le souhaitez.~ [rh#is303] ~Il semblerait que j'aie reçu pour instruction de rester à vos côtés, ma dame, si vous le souhaitez.~ [rh#is303]
 @43   = ~Je m'attendais à autant, vraiment. Sir Evendur aurait probablement souhaité s'impliquer lui-même, si… les circonstances le permettaient. Je ne peux qu'espérer prouver être un substitut adéquat.~
@@ -422,7 +422,7 @@
 @421  = ~Tu sembles plus heureuse que la plupart d'entre eux.~
 @422  = ~Différentes personnes trouvent satisfaction dans différentes choses.~
 @423  = ~Peu de chemins dans la vie sont tout sauf difficiles.~
-@424  = ~Je doute qu'un Tyrite ou un Tormite accorde une grande estime à ce sentiment.~
+@424  = ~Je doute qu'un Tyréen ou un Torméen accorde une grande estime à ce sentiment.~
 @425  = ~Je n'apprécie pas cette insinuation, Isra, et les autres membres de mon église non plus.~
 @426  = ~Pour la plupart, peut-être.~
 @427  = ~Oui, parfois je l'oublie, je suppose.~
@@ -694,7 +694,7 @@
 @693  = ~HAHHAH ! Alors c’est dit !~
 @694  = ~Vous... accepteriez-vous l'aide de cette créature révoltante ? De toute façon, elle va sans doute se retourner contre nous bien assez tôt.~
 @695  = ~Moi, bon garçon !~
-@696  = ~Par Sunie, ce cyriste est aussi fou que son dieu ! Nous ferions mieux de le détruire rapidement, <CHARNAME>.~
+@696  = ~Par Sunie, ce Cyriquiste est aussi fou que son dieu ! Nous ferions mieux de le détruire rapidement, <CHARNAME>.~
 @697  = ~Nous devons les aider, <CHARNAME>. Par Sunie, je ne peux que prier pour qu'il ait encore la force de survivre au voyage.~
 @698  = ~Je... Je sais, que ce n'est pas sûr. Mais aidez-moi s'il vous plaît !~
 @699  = ~Par Sunie ! Quel misérable démon venons-nous d'aider !?~
@@ -777,7 +777,7 @@
 @776  = ~Si les gens nous regardent mal, c'est uniquement à cause de Viconia.~
 @777  = ~J'ai bien peur que ce soit ainsi que je fonctionne.~
 @778  = ~Ne vous inquiétez pas, j'ai l'intention de le faire.~
-@779  = ~Alors veillez à ce que nous compensions correctement la présence de la Sharite.~
+@779  = ~Alors veillez à ce que nous compensions correctement la présence de la Sharéenne.~
 @780  = ~Je vois. Alors j'ai bien peur de n'avoir pas d'autre choix que de prendre congé de votre groupe.~
 @781  = ~Je l'espère bien.~
 @782  = ~Je vous pensais mieux que ça, <CHARNAME>, mais je vois que je me suis trompée. En l'honneur de notre ancienne amitié, je n'agirai pas contre vous maintenant, mais je prie pour que nos chemins ne se croisent plus.~
@@ -861,7 +861,7 @@
 @860  = ~Mon père était général et ma mère était autrefois bardesse. Ils vivent tous les deux à Eshpurta et sont désormais en semi-retraite. Même si je sais que ma mère déteste ça et préférerait de loin retourner à Crimmor. J'ai aussi deux sœurs aînées, qui vivent toutes deux actuellement à Athkatla, pour autant que je sache.~
 @861  = ~Je suis certaine que vous en avez déjà assez entendu parler de mon père. Ma mère était bardesse autrefois… un mariage étrange, peut-être, mais ils ont réussi à faire la majeure partie du travail. Mes sœurs aînées vivent actuellement toutes les deux à Athkatla, je crois.~
 @862  = ~Nous étions tous assez proches autrefois, aussi impossible que cela puisse paraître maintenant. Je... préférerais vraiment ne pas en parler pour le moment, <CHARNAME>.~
-@863  = ~Oui, les ancêtres de mon père étaient des seigneurs de guerre calishites, m'a-t-on dit. Malheureusement, notre famille n’a jamais complètement perdu son côté militant. Ma mère, cependant, est membre de la famille Crytrapper, l'une des principales maisons nobles et marchandes d'Amn.~
+@863  = ~Oui, les ancêtres de mon père étaient des seigneurs de guerre calishites, m'a-t-on dit. Malheureusement, notre famille n’a jamais complètement perdu son côté militant. Ma mère, cependant, est membre de la famille Piègelarme, l'une des principales maisons nobles et marchandes d'Amn.~
 @864  = ~Amn est une... terre pour le moins extravagante, même si nous sommes un peu  plus généreux que nous ne pourrions l'être dans notre passion pour la richesse. Le statut en Amn vient de l'affichage de la prospérité plutôt que du simple fait de l'avoir, donc nos nobles rivalisent en organisant les célébrations les plus somptueuses qu'ils peuvent se permettre. Quoi qu’on puisse dire d’autre à propos de cette pratique, l’argent qui autrement aurait été thésaurisé finit par se diriger vers ceux qui en ont le plus besoin, et je n'ai rien contre cela.~
 @865  = ~Jolie, vraiment, même si cela peut devenir légèrement bruyant pendant la saison des caravanes. Il se pourrait bien que toutes les caravanes de Féérune traversent la ville à un moment donné... Certaines personnes le prétendent certainement.~
 @866  = ~Le maire est un homme bon, soutenu par des personnes tout aussi bonnes, et les confessions de Sunie, Lliira, Milil, et Chauntea dominent les autres. Je ne saurais dire si la prospérité de Crimmor est due à un bon leadership ou à des religions bienveillantes. Peut-être une combinaison des deux.~
@@ -922,7 +922,7 @@
 @921  = ~Je n'aime pas beaucoup la magie sauvage, bien qu'elle soit elle-même d’une compagnie assez agréable.~
 @922  = ~Vraiment, je trouve totalement irresponsable que nous ne l'ayons pas encore ramenée chez elle. Cependant, c'est tout ce que je suis prête à dire à son sujet.~
 @923  = ~Je n'ai rien contre elle.~
-@924  = ~Le Sharite ? Je la préfère là où je peux la voir, mais je dois vous avertir de ne jamais vous fier à ce qu'elle dit.~
+@924  = ~La Sharéenne ? Je la préfère là où je peux la voir, mais je dois vous avertir de ne jamais vous fier à ce qu'elle dit.~
 @925  = ~Je ne sais pas quoi penser de lui, à vrai dire.~
 @926  = ~Je connais très peu son peuple, même si je suis reconnaissante d'avoir l'opportunité de rectifier cela. Je peux en imaginer peu qui soient plus dignes que Yeslick.~
 @927  = ~Je... ne le crois pas.~
