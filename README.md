@@ -251,7 +251,7 @@ This component installs banters between Isra and Gavin, if this mod is detected.
 #### Special Acknowledgements to:
 
 - This could never have happened without K'aeloree, who offered tons of advice, proofreading, help with the often incomprehensible cross-platform coding, and some of the NPC banters as well. So a huge thanks for that!
-- <a href="http://www.spellholdstudios.net/">Spellhold Studios</a> team for hosting the mod (<a href="http://www.shsforums.net">Forums</a>)
+- <a href="https://www.shsforums.net/">Spellhold Studios</a> team for hosting the mod.
 - Coland: Italian translation.
 - JamesMaxwell & Arcanecoast.ru: Russian translation.
 - Portrait: Lady Lesatho.
