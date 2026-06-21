@@ -2518,7 +2518,7 @@ END
 APPEND RH#ISRAJ
 
 IF ~Global("rh#IsraKrystinSlythe","GLOBAL",1)~ rh#int.slythe
- SAY @769 /* Madness and cruelty masquerading as love and devotion... I don't whether I should feel pity or disgust. */
+ SAY @769 /* Madness and cruelty masquerading as love and devotion... I don't know whether I should feel pity or disgust. */
  = @770 /* Would that they could finally learn in death what they failed to appreciate in life, though I find it rather unlikely. */
 IF ~~ DO ~SetGlobal("rh#IsraKrystinSlythe","GLOBAL",2)~ EXIT
 END
