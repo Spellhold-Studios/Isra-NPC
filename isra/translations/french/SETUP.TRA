@@ -1,0 +1,176 @@
+//@0    = ~v3.3~
+
+@1    = ~Mod Isra NPC pour BG:EE, EET, BGT et TuTu~
+@2    = ~Contenu mods croises Valerie/Isra~
+@3    = ~Contenu mods croises Gavin/Isra~
+
+@11   = ~Vous devez avoir installe Tutu, BGT, BG:EE ou EET pour installer Isra NPC pour le mod BG.~
+@12   = ~Veuillez installer Isra NPC pour le composant principal BG avant le contenu supplementaire.~
+@13   = ~Valerie ne semble pas être installé.~
+@14   = ~Mod Valerie installé et détecté.~
+@15   = ~Mod Valerie non installé ni détecté.~
+@16   = ~Gavin ne semble pas être installé.~
+
+@21   = ~Votre jeu SoD doit etre fusionne avant que les mods puissent etre installes sur ce jeu. Consultez le fichier Lisez-moi pour plus d'informations et un lien pour telecharger le DLC Merger ou Modmerge.~
+@22   = ~Installation de Tutu detecte.~
+@23   = ~Installation de BGT detecte.~
+@24   = ~Installation de l'Édition Amelioree de Baldur's Gate detecte.~
+@25   = ~Installation de la Trilogie de l'Edition Amelioree detecte.~
+
+
+/* ----------- *
+ *  Créatures  *
+ * ----------- */
+@1006 = ~Messager~
+
+
+/* ---------- *
+ *  PNJ Isra  *
+ * ---------- */
+@1007 = ~Isra~
+@1008 = ~Interrogée sur son passé, Isra rit et admet qu'il y a très peu de choses à raconter jusqu'à présent. Elle explique qu'elle a passé les huit dernières années à Crimmor, la capitale des caravanes de l'Amn, parmi la famille de sa mère, écuyère d'un paladin de Sunie dans l'Ordre de la Rose Écarlate. Même si elle semble aimer parler de la ville, on a l'impression qu'elle est ravie d'en être enfin loin et de découvrir le monde, seule.~
+
+@1010 = ~Je suis vraiment honorée d'être en votre compagnie.~ [rh#is001]
+@1011 = ~Certains des choix que vous avez faits ne me plaisent pas.~ [rh#is002]
+@1012 = ~Je ne vais pas rester là à regarder ça plus longtemps.~ [rh#is003]
+@1013 = ~Assez ! Je ne resterai pas dans ce groupe plus longtemps.~ [rh#is004]
+@1014 = ~C'est nouveau... et ce n'est pas tout à fait importun.~ [rh#is005]
+@1015 = ~Ces heures commencent à me peser.~ [rh#is006]
+@1016 = ~Si seulement nous avions des Lliirans parmi nous pour rire et oublier l'ennui.~ [rh#is007]
+@1017 = ~Pour la Dame aux Cheveux de feu !~ [rh#is008]
+@1018 = ~Pour tout ce qui est bon !~ [rh#is009]
+@1019 = ~Pour la gloire de Sunie !~ [rh#is010]
+
+
+@1022 = ~L'aide d'un guérisseur, s'il vous plaît !~ [rh#is013]
+@1023 = ~Aussi charmant soit-il ici, la civilisation commence à me manquer.~ [rh#is014]
+@1024 = ~Ah, la ville, dans toute sa magnificence... et son infamie.~ [rh#is015]
+@1025 = ~Je me demande quelles merveilles perdues nous pourrions trouver cachées ici.~ [rh#is016]
+@1026 = ~Tout semble possible à la lumière du jour.~ [rh#is017]
+@1027 = ~'C'est une belle nuit... du moins pour le moment.~ [rh#is018]
+@1028 = ~Je vous écoute.~ [rh#is019]
+@1029 = ~De quoi avez-vous besoin ?~ [rh#is020]
+@1030 = ~Comment puis-je aider ?~ [rh#is021]
+@1031 = ~Je suis prête.~ [rh#is022]
+@1032 = ~Oui ?~ [rh#is023]
+@1033 = ~Oui, qu'y-a-t-il ?~ [rh#is024]
+@1034 = ~Bien sûr.~ [rh#is025]
+@1035 = ~Très bien.~ [rh#is026]
+@1036 = ~Comme vous le souhaitez.~ [rh#is027]
+@1037 = ~Je ferai comme vous dîtes.~ [rh#is028]
+@1038 = ~Oui, je le pensais. ~ [rh#is029]
+@1039 = ~Certainement.~ [rh#is030]
+@1040 = ~Comme vous voulez.~ [rh#is031]
+
+
+@1043 = ~Cela ne fonctionne pas du tout !~ [rh#is034]
+@1044 = ~C'est plus que ce que je peux porter.~ [rh#is035]
+@1045 = ~Hmm ?~ [rh#is036]
+@1046 = ~Cela devrait être intéressant.~ [rh#is037]
+@1047 = ~Mes sortilèges...~ [rh#is038]
+
+/* =============== *
+ *  WeiDU prompts  *
+ * =============== */
+@-1000= "Le mod %TP2_FILE_NAME% contient"
+@-1001= "composants optionnels distincts.
+Pour gagner du temps, vous pouvez choisir ce que vous souhaitez faire d'eux
+au niveau general plutot que de repondre aux questions pour chacun.
+"
+@-1002= "Que faut-il faire de tous les composants qui NE sont PAS ENCORE installes ?
+Les [I]nstaller, les [S]auter, dem[A]nder pour chacun ? "
+@-1003= "Que faut-il faire de tous les composants qui sont DEJA installes ?
+Les [R]einstaller, les s[U]pprimer, les [S]auter, dem[A]nder pour chacun ? "
+
+@-1004= "S'IL VOUS PLAIT, envoyez par e-mail le fichier"
+@-1005= "a"
+
+@-1006= "Installer le composant ["
+@-1007= "] ?
+[R]einstaller, co[N]server, s[U]pprimer ou [Q]uitter ? "
+@-1008= "] ?
+[I]nstaller, [N]e pas installer ou [Q]uitter ? "
+
+@-1009= "Entrez une partie du nom du module : "
+
+@-1010= "Reinstallation du composant ["
+@-1011= "] "
+@-1012= "Reinstallation dans la langue"
+
+@-1013= "Suppression de l'ancienne installation de ["
+@-1014= "] au prealable..."
+@-1015= "SUPPRESSION REUSSIE DE L'ANCIEN"
+
+@-1016= "Installation en cours"
+@-1017= "ERREUR pendant l'installation de ["
+@-1018= "], retour a l'etat anterieur"
+@-1019= "INSTALLATION REUSSIE"
+@-1020= "Saute"
+@-1021= "Suppression de ["
+@-1022= "] (composant #"
+@-1023= ")"
+@-1024= "SUPPRESSION REUSSIE DE ["
+
+@-1025= "] ?
+[R]einstaller, co[N]server, s[U]pprimer, [Q]uitter ou choisir un parmi :"
+@-1026= "] ?
+[N]e pas installer, [Q]uitter ou choisir un parmi :"
+@-1027= " (installe actuellement)"
+
+@-1028= "Souhaitez-vous afficher les composants de ["
+@-1029= "] ?
+[Y]Oui, [N]on ? "
+
+@-1030= "] ?
+choisir un parmi :"
+@-1031= "] ?
+[R]einstaller, co[N]server, [Q]uitter ou choisir un parmi :"
+@-1032= "INSTALLATION ECHOUEE A CAUSE D'ERREURS"
+@-1033= "INSTALLATION AVEC DES ALERTES"
+@-1034= "Souhaitez-vous afficher les instructions (ReadMe) ? [Y]Oui [N]on"
+@-1035= "Dans la langue"
+
+@-1036= "Saute le GROUPE ["
+@-1037= "] pour cause d'absence des pre-requis."
+
+@-1038= "dem[A]nder pour chaque composant, tout [S]auter, ou choisir une selection pre-definie :"
+@-1039= "dem[A]nder pour chaque composant, [R]einstaller la configuration courante, tout s[U]pprimer, tout [S]auter, ou choisir une selection pre-definie :"
+
+@-1040= "
+Veuillez choisir la langue dans laquelle vous souhaitez jouer au jeu.
+Si par la suite vous desirez jouer au jeu dans une langue differente, il vous
+faudra editer le fichier weidu.conf et reinstaller vos mods.
+"
+@-1041= "Tcheque"
+@-1042= "Allemand"
+@-1043= "Anglais"
+@-1044= "Espagnol"
+@-1045= "Francais"
+@-1046= "Italien"
+@-1047= "Polonais"
+@-1048= "Portugais"
+@-1049= "Turc"
+@-1050= "Japonais"
+@-1051= "Coreen"
+@-1052= "Chinois simplifie"
+@-1053= "Russe"
+@-1054= "Ukrainien"
+
+@-1060= "
+Ce jeu est disponible en plusieurs langues mais WeiDU ne sait pas laquelle a ete choisie quand ce mod a ete installe.
+
+Veuillez indiquer quelle langue du jeu a ete utilisee quand vous avez installe ce mod. Votre choix servira jusqu'a ce que WeiDU s'arrete mais ne sera pas memorise.
+"
+@-1061= "
+Utilisation de"
+@-1062= " et "
+
+@-1063= "INSTALLATION ABANDONNEE"
+@-1064= "Abandon de l'installation de ["
+@-1065= "], retour a l'etat anterieur"
+
+
+
+
+
+

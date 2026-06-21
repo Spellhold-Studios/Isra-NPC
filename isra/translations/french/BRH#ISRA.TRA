@@ -1,0 +1,572 @@
+// Ajantis
+// -------
+@0    = ~Je dois l'avouer, ma dame, j'ai eu très peu de relations avec les membres de votre ordre auparavant.~
+@1    = ~Ce n'est pas mon ordre, Sire Ajantis. Pas encore. Comme vous, je ne suis encore qu'une novice.~
+@2    = ~Attendez-vous que l'Ordre de la Rose Écarlate décidera prochainement de votre adhésion ?~
+@3    = ~Pas en tant que tel, non. Nous avons... beaucoup moins de formalités que vous, j'en suis sûre.~
+@4    = ~Je n'en doute pas. Je ne veux pas vous offenser, mais je ne vous imagine pas appartenir à une église aussi désorganisée.~
+@5    = ~Ce sont de bonnes personnes, mon seigneur.~
+@6    = ~C'est peut-être vrai, mais on m'a toujours appris que sans discipline appropriée, même les meilleures intentions peuvent échouer. Ne le trouvez-vous pas ainsi ?~
+@7    = ~Parfois, et pour certaines personnes. Mais ne constatez-vous pas également qu'il y a des gens au sein de votre propre église dont... le zèle l'emporte sur leur miséricorde, pour ainsi dire ? Plus que quelques-uns, peut-être.~
+@8    = ~Peut-être que je suis allé trop loin, ma dame, mais ma question était sérieuse. Votre hostilité est injustifiée.~
+@9    = ~Je... non, pardonnez-moi. C’est une vieille dispute, que j’ai eue bien trop souvent avec un écuyer de Tyr. Inutile de dire que nous ne sommes plus des amis très proches.~
+@10   = ~Je vois. Alors il faudra éviter cette dispute à l’avenir. Allons-nous rattraper les autres ?~
+@11   = ~Ce doit vraiment être un grand privilège de servir aux côtés d'un homme aussi renommé que Sir Keldorn.~
+@12   = ~C'est vrai, ma dame. Le connaissez-vous ?~
+@13   = ~Seulement de loin. Mon père a travaillé avec lui une fois, il y a plusieurs années. Il fut impressionné, quoique quelque peu... perturbé par sa droiture. Je crains que mon père ait tendance à adopter une approche plus... pragmatique des affaires.~
+@14   = ~Un sentiment partagé par beaucoup trop de personnes en Amn, je l'ai remarqué.~
+@15   = ~Je ne suis pas en désaccord. Si je peux me permettre, Athkatla semble être un endroit étrange et peu confortable pour un résident d'Eauprofonde.~
+@16   = ~Peut-être. Cependant, je vais là où on a besoin de moi, et l'enceinte du Cœur Radieux est accueillante, même si le reste de la ville ne l'est pas.~
+@17   = ~Si jamais vous avez l'occasion de visiter Crimmor, je serais heureuse de vous diriger vers un certain nombre de mes amis. Ils sont pour le moins très arrangeants.~
+@18   = ~Je ne suis... pas sûr que ce soit tout à fait approprié, ma Dame.~
+@19   = ~Je ne voulais pas insinuer des festivités orgiaques et ivres, Sir Ajantis.~
+@20   = ~Je... pardonnez-moi si je vous ai offensé, Lady Isra. Si vous pouviez m'excuser...~
+@21   = ~Je me souviens avoir entendu parler, l'année dernière, d'une brève campagne du Cœur Radieux contre les Sythillisiens. Connaissez-vous quelqu'un impliqué ?~
+@22   = ~J'y étais moi-même, en l'occurrence, en tant qu'écuyer de Sir Keldorn. Je dois admettre que je ne savais pas que les exploits de l'Ordre étaient de notoriété publique.~
+@23   = ~Vos troupes traversent Crimmor assez souvent. Nous avons tendance à suivre ce genre de choses.~
+@24   = ~Si seulement tous ceux qui observent nos mouvements étaient aussi bienveillants.~
+@25   = ~Ça doit être étrange d'être aussi visible.~
+@26   = ~Madame, je ne peux pas vous imaginer être timide.~
+@27   = ~Très intelligent, monsieur. Non, je me demande seulement parfois à quel point la vie dans votre ordre serait différente de la mienne.~
+@28   = ~Il y a probablement plus de similitudes que de différences.~
+@29   = ~Peut-être, mais je n'ai jamais assisté à une bataille rangée. Bien sûr, j'ai vu plus d'un repaire de dragons... ne serait-ce qu'après coup.~
+@30   = ~Alors voilà un parallèle évident.~
+@31   = ~Je ne suis pas sûre de comprendre.~
+@32   = ~Quelle que soit sa religion, un chevalier fait toujours un travail admirable pour garder son écuyer hors de danger.~
+@33   = ~Oui, je suis sûr qu'aucun de nous ne serait là s'il en était autrement.~
+@34   = ~Tout comme moi.~
+
+// Alora
+// -----
+@35   = ~Alors, que fais-tu quand tu n'officies pas en tant que paladin, Isra ? Est-ce que les chevaliers organisent parfois des fêtes ?~
+@36   = ~Presque toutes les religions ont des jours saints, même si j'imagine que peu seraient ravis de les entendre qualifier de fêtes.~
+@37   = ~Et alors... quoi ? Vous restez assis à écouter un type radoter toute la nuit ? Ça... euh, ça n'a pas l'air très amusant.~
+@38   = ~*sourire* Certaines personnes auraient certainement besoin de rappels supplémentaires, ma Dame. Nos propres Grandes Fêtent te plairont peut-être davantage, surtout si tu aimes la musique et la danse.~
+@39   = ~Ah ? Comment sont-elles ?~
+@40   = ~Je ne peux pas dire que j'y suis allé ici, malheureusement. À Crimmor, Sunie, Lliira, et Milil partagent un temple, dont les festivités ont tendance à devenir... plutôt folles par moments.~
+@41   = ~Ça n'a pas l'air de t'impressionner.~
+@42   = ~... Il y a une très bonne raison pour laquelle je ne bois pas, Alora.~
+@43   = ~Quoi... oh. Oh. Hahaha, y a-t-il une chance que je puisse t'arracher cette histoire ?~
+@44   = ~Non.~
+@45   = ~Alora, as-tu ?~
+@46   = ~Si tu avais daigné demander, je t'aurais laissé regarder.~
+@47   = ~Mais où est le plaisir ?~
+@48   = ~Ces choses sont-elles réelles, Izzy ?~
+@49   = ~Certainement. C'est un héritage de ma mère, un de mes préférés, compte tenu du motif rouge écarlate. Maintenant, peux-tu me le rendre, s'il te plaît ?~
+@50   = ~D'accord, d'accord. Voici. Tu n'as pas besoin d'être aussi grincheuse, tu sais.~
+@51   = ~Grincheuse ? Alora, Je sais que tu veux bien faire, mais si tu n'arrives pas à maîtriser ces... impulsions, tu risques de finir un jour en prison. Ou pire. J'aimerais que tu grandisses suffisamment pour le reconnaître, au moins.~
+@52   = ~Ouais, tu es si sérieuse tout d'un coup… Je suis désolée d'avoir dit quoi que ce soit !~
+
+// Branwen
+// -------
+@53   = ~Qu'est-ce que... c'est ?~
+@54   = ~Ceci ? Il s'agit d'un parfum calishite. Un vieux favori de famille, bien qu'un peu difficile à trouver ces derniers temps. Vous pouvez bien sûr l'essayer.~
+@55   = ~Je suis une guerrière, pas une danseuse.~
+@56   = ~Il n'est pas nécessaire d'être une danseuse, comme vous le dites, pour avoir un certain respect pour soi et son apparence.~
+@57   = ~L'auto-respect ne se gagne pas en s’aspergeant de parfums nauséabonds, femme. Il se gagne par la force de la volonté et la force des bras.~
+@58   = ~Et qu'en est-il de la dignité ? Ne vous souciez-vous pas de ce que les autres pensent de vous ? Même si je suis réticente à vous le faire remarquer, un bain ne serait pas de trop.~
+@59   = ~Si mon odeur vous offense à ce point, Sunite, alors vous pouvez vous écarter.~
+@60   = ~...~
+@61   = ~*soupir* Pardonnez mon mauvais caractère, Branwen. J'ai... entendu vos histoires sur le Loup des Mers. Si vous croyez que nous vous aurions moins d'estime si vous acceptiez pleinement votre genre, sachez que c'est faux. Vous avez laissé les Sélénae derrière vous. Ne portez pas leurs préjugés avec vous.~
+@62   = ~Assez. Ces mesquineries ne me regardent plus maintenant, comme vous devriez le savoir. Laissez-moi tranquille.~
+@63   = ~Je ne peux vraiment pas imaginer que cela ne se vide jamais pour vous, Branwen… combattre pour le plaisir de combattre, sans rien d'autre derrière.~
+@64   = ~Que faut-il d'autre ? Vous êtes une guerrière autant que moi, Isra. Pouvez-vous nier l'excitation de l'instant, la gloire, la bravoure ? C'est ainsi que nous savons que nous sommes en vie.~
+@65   = ~Et pourtant, j'ai vu avec quelle rapidité vous vous laissez aller à l'hydromel après une victoire. Voulez-vous me dire que de telles réjouissances ne vous réjouissent pas aussi le cœur ?~
+@66   = ~Non, je n'ai rien dit de tel. Mais maintenant, vous allez m'interroger sur les hommes, peut-être, et ensuite sur l'amour lui-même... oui, je crois que je touche juste.~
+@67   = ~Nos croyances sont en désaccord...~
+@68   = ~Seulement pour vous, Sunite.~
+@69   = ~Et vous n'êtes pas une jeune fille délicate. Je vous ai vu au combat. En vérité, c'est une chose étrange d'exprimer la passion des sunites, et pourtant vous le faites quand même.~
+@70   = ~... Je ne prends aucun plaisir pervers au massacre et je ne me bats pas non plus dans le camp qui voudrait de moi, comme le font si souvent les adeptes de Tempus.~
+@71   = ~Je me bats à vos côtés, femme. N'oubliez pas ça.~
+@72   = ~Je... non, vous avez raison. Pardonnez-moi l'insinuation.~
+@73   = ~N'y pensez pas. Mais allez, j'en ai assez de cette dispute... même si c'est une querelle que je m'attends à avoir encore de nombreuses fois avant que cette quête ne soit terminée.~
+@74   = ~Le défi était honorable, Sunite. Voulez-vous vraiment me le refuser ?~
+@75   = ~Honorable ? Branwen, vous voulez rire. Et il y a très peu d’honneur à trouver dans un concours aussi... insignifiant.~
+@76   = ~Tempus voit l'honneur dans tous les concours de force, femme, du plus important au plus petit.~
+@77   = ~Ne vous renfrognez pas ainsi, Isra. Ce ne serait pas la première fois que vous rendriez involontairement hommage à Ghelryn Foehamer. Non, loin de là.~
+@78   = ~... Très bien. Cependant, si je gagne, j'exigerais un forfait.~
+@79   = ~Pour un simple combat de bras ?~
+@80   = ~Oui.~
+@81   = ~J'espère que cela n'implique pas davantage votre parfum écœurant ?~
+@82   = ~Tout simplement du savon, je vous l'assure.~
+@83   = ~Vous devrez d'abord gagner.~
+@84   = ~J'en suis bien consciente.~
+@85   = ~Alors nous sommes d'accord. Peut-être qu'il y a encore de l'espoir pour vous, Isra.~
+
+// Coran
+// -----
+@86   = ~Magnifique. Si nous avions plus de temps, je pourrais écrire un sonnet rien que sur les pommettes de cette jeune femme... ~
+@87   = ~Et ses yeux, plus radieux que des saphirs, et les cheveux qui brillent au sommet de sa tête comme tant d'or... si j'en avais le talent, j'en écrirais un tout de suite.~
+@88   = ~*rire*~
+@89   = ~J'avoue, ma Dame, j'étais sur le point de me présenter à elle, mais peut-être devrions-nous envisager de vous présenter à la place !~
+@90   = ~Ce ne serait guère judicieux, cher elfe. N'avez-vous pas remarqué son alliance ?~
+@91   = ~Ah, mais que sont ces choses-là face à la gloire du véritable amour ?~
+@92   = ~Le véritable amour ? On prend rarement le temps de savourer une romance avant de passer à la suivante. C'est bien loin du véritable amour.~
+@93   = ~Voleter, Isra ? Beaucoup de vos propres foi s'envolent aussi, je crois, et surtout votre déesse elle-même ! Voudriez-vous lui dire des mots aussi froids ?~
+@94   = ~... Il y a un monde de différence, Coran.~
+@95   = ~En effet, vous approuvez l'un mais pas l'autre ! Mais je ne suis pas trop fier pour dire que vous avez peut-être raison, chère dame. Peut-être voudriez-vous essayer de m'expliquer mes erreurs ?~
+@96   = ~*sourire* Je ne suis pas une courtisane.~
+@97   = ~Hélas, et c'est dommage que vous ne serviez pas votre déesse d'une manière aussi directe que je sers la mienne !~
+@98   = ~Pour vous, peut-être. Mais allez, cette conversation est devenue ennuyeuse, et il y a beaucoup à faire avant la fin de la journée.~
+@99   = ~Coran, J'apprécierais vraiment que vous arrêtiez de me regarder comme ça.~
+@100  = ~Pardonnez-moi, ma dame... comme quoi, exactement ?~
+@101  = ~Comme si vous essayiez de décider quel est précisément le meilleur compliment à me faire.~
+@102  = ~*rire* En effet. Et pourtant, on m'a toujours laissé croire qu'il n'y avait pas de manière plus appropriée de saluer une Sunite.~
+@103  = ~Cela s'applique davantage aux Gardiens de Cœur, mais quand même... nous avons tendance à préférer les compliments... spontanés. Spontané. Le cœur parle plus vrai que l'esprit.~
+@104  = ~Et si mon cœur a tout simplement trop à dire sur le sujet ? Plus que ce que l'on peut rapidement et facilement exprimer ?~
+@105  = ~Alors peut-être devriez-vous le laisser silencieux pour une fois. Cela couvre les autres assez souvent comme ça.~
+@106 = ~Ah, vous me blessez, chère dame ! Mais si c'est le silence que vous désirez, je devrai me contenter de vous admirer de loin.~
+@107 = ~*soupir* Parfois, j'ai peur que vous soyez trop pour moi, Coran. Je devrais pouvoir rester en colère contre vous plus d'un instant.~
+@108 = ~Si cela peut vous consoler, je m'attendais à vous avoir dans mon lit il y a quelque temps.~
+@109 = ~Ah... non. Non, ce n'est pas une consolation du tout.~
+@110 = ~Pourquoi un tel regard désapprobateur, Isra ? J'ai à peine abandonné l'enfant à son sort.~
+@111 = ~Oui, et ce serait monstrueux de votre part si vous l'aviez fait. Pourtant, Coran, une femme mariée ?~
+@112 = ~Vous avez vu son mari, n'est-ce pas ? Pas la meilleure affaire, loin de là. Pouvez-vous lui en vouloir de vouloir quelque chose d'un peu plus... savoureux ?~
+@113 = ~... savoureux.~
+@114 = ~J'apporte un si doux secours aux femmes seules et malheureuses de Féérune, ma dame. Vous ne pouvez certainement pas me le reprocher.~
+@115 = ~Vous vous apportez du secours, Coran. Ne prétendez pas que vos motivations sont égoïstes.~
+@116 = ~Vous me jugez beaucoup trop sévèrement, ma chère. Ne nous fâchons pas maintenant.~
+@117 = ~Je vous juge juste assez sévèrement. Si vous aviez la moindre notion de respect, d'empathie ou de responsabilité, ce serait une agréable surprise.~
+@118 = ~D'accord, d'accord… réprimandez-moi si vous le souhaitez. Ne vous attendez pas à ce que je me sente trop coupable, cependant.~
+@119 = ~Je vous respecterais davantage si c'était le cas.~
+@120  = ~Eh bien, dans ce cas...~
+@121  = ~ Étrange. Je ne savais pas qu'un paladin était autorisé à abandonner une dispute.~
+
+// Dynaheir
+// --------
+@122  = ~Tu es d'une allure plus agréable que je ne l'aurais imaginé, compte tenu de ta vocation martiale.~
+@123  = ~Merci beaucoup, Dame Dynaheir.~
+@124  = ~Tu n'as pas besoin de te glorifier d'éloges aussi simples, Isra. La réalité de la guerre n'affecte-t-elle pas toujours ton esprit festif ?~
+@125  = ~Je ne suis pas sûr de comprendre ce que tu veux dire.~
+@126  = ~Ce monde est parfois un endroit des plus désagréables. « Laid », je crois, c'est ainsi que tu le qualifierais. Tu n'es pas assez simple pour détourner ton esprit de telles vérités. Ne recules-tu jamais devant l'horreur de la guerre ?~
+@127  = ~Parfois, peut-être. Il y a des Gardiens de Cœur qui ne voient que la beauté dans le monde qui les entoure, qui peuvent tirer un rayon de lumière des histoires les plus sombres...*sourire* Si seulement j'étais l'un d'eux.~
+@128  = ~Mais je donnerais volontiers ma vie pour concrétiser leurs visions, et peut-être y a-t-il là une bénédiction.~
+@129  = ~C'est triste, je trouve, que ta déesse n'ait pas d'adeptes dans mon propre pays.~
+@130  = ~Je serais ravi de t'enseigner ses voies, si tu souhaites changer cela.~
+@131  = ~Non, Isra. Mon cœur n'est pas aussi généreux, je le crains, et ne le sera jamais.~
+@132  = ~La Rashéménie doit être une terre riche si tous ses mages sont comme toi, Dame Dynaheir. Nos propres lanceurs de sorts laissent souvent... beaucoup à désirer.~
+@133  = ~On voit souvent que lorsqu'on n'a pas d'ennemi commun, on se retourne contre soi-même. La Rashéménie est unie dans son défi face à Thay. Tes propres terres n’ont pas d’ennemis aussi présents.~
+@134  = ~Et par la grâce des dieux, puisse-t-il en rester ainsi.~
+@135  = ~Les sorcières de Rashéménie... ce nom m'a toujours semblé si inquiétant lorsque mes tuteurs le prononçaient chez eux. Pourtant, j'imagine qu'elles rendaient toute leçon de magie aussi terrifiante que possible.~
+@136  = ~Elles n'avaient pas tort. Si les Magiciens Rouges ne nous ont rien appris d'autre, c'est qu'ils nous ont appris que la magie est dangereuse entre de mauvaises mains.~
+@137  = ~Beaucoup de choses dans ce monde sont dangereuses entre de mauvaises mains.~
+@138  = ~Oui, c'est la triste vérité.~
+@139  = ~Isra, je commence à entendre des histoires indélicates à ton sujet dans les auberges locales, dont tu devrais peut-être être au courant.~
+@140  = ~Des histoires ? Je... suis absolument certaine de n'avoir rien fait d'inconvenant.~
+@141  = ~Rien du tout ?~
+@142  = ~*soupir* J'aimerais croire que les histoires ont pris de l'ampleur à force de les raconter. Tu attires plus l'attention que tu ne le souhaiterais avec tes manières amoureuses. N'as-tu vraiment rien fait du tout ?~
+@143  = ~Je... une fois, je suppose, mais même alors, ce n'était qu'un simple baiser, rien de plus. C'était un Sunite ; c'est une salutation et un adieu assez courants parmi nous.~
+@144  = ~Était-il aussi barde ?~
+@145  = ~Il ne m'aurait jamais calomnié, Dynaheir.~
+@146  = ~Alors tu te trouvais peut-être dans un lieu public. Il est sans doute rare dans ces régions de voir un paladin se livrer à de tels actes, même les plus bénins...un sujet propice aux ragots mesquins, je pense.~
+@147  = ~... Oui.~
+@148  = ~N'aie pas l'air si abattue, mon enfant. C'est désagréable, mais nous avons affronté des maux pires qu'une chanson grivoise mal composée.~
+@149  = ~Oui, mais c'est précisément le résultat que j'espérais éviter. Il y a déjà assez d'histoires de frivolité sunite comme ça. Je...~
+@150  = ~As-tu honte de ton église, Isra ?~
+@151  = ~Non ! Bien sûr que non.~
+@152  = ~Alors dis-moi, pourquoi cela te troublerait-il autant, si tu n'as rien fait de honteux ?~
+@153  = ~Je...je ne sais pas. Non...non, ce n’est pas tout à fait vrai, mais je préfère ne pas en parler.~
+@154  = ~J’oublie parfois combien tu es jeune.~
+@155  = ~... Tu ne me fais pas me sentir mieux, Dynaheir.~
+@156  = ~Peut-être pas, mais c'est ta vocation, Isra. Pas la mienne.~
+@157  = ~*rire* Merci. Tu es une très bonne amie, c'est le moins qu'on puisse dire.~
+@158  = ~Avec tes rappels constants, il serait très difficile d'oublier.~
+
+//Edwin
+// -----
+@159  = ~Peuh ! Nous ferions mieux de retourner rapidement à la civilisation, <CHARNAME>. Même la paladine commence à être décoiffée, et elle n'a rien à offrir à ce groupe à part son apparence.~
+@160  = ~Surveille ta langue, sorcier. Je ne suis pas d'humeur à entendre tes bêtises.~
+@161  = ~Je ne te pensais pas capable de plus d'esprit qu'un hobgobelin, mais même toi, tu devrais être capable de gérer plus d'une réplique. Non? Enfin, peut-être pas.~
+@162 = ~Chaque instant que je perds avec toi, Edwin, est un instant qui pourrait être utilisé à meilleur escient.~
+@163 = ~Tu n'es sans doute pas encore assez évoluée pour comprendre le concept du multitâche, et encore moins pour maîtriser une compétence aussi rudimentaire. (Bah ! Pourquoi je perds mon temps avec ces idiots est un mystère.)~
+@164 = ~Tu ne vois pas que je suis occupée, ma belle ? Même ton armure est loin d'être assez polie pour servir de miroir à raser.~
+@165 = ~Et je ne te regarderais pas, si j'avais le choix. Aucun artifice ne saurait dissimuler la laideur de ton âme, Edwin, et tes autres charmes sont déjà bien maigres.~
+@166 = ~Pfff ! Ton avis sur la question n'aurait de valeur que si je daignais t'inviter dans mon lit. Et même dans ce cas, je pourrais trouver un meilleur usage à ta bouche. (Hmm, je me demande...)~
+@167 = ~Avec de telles manières, sorcier, la seule compagnie que tu apprécieras est celle que tu invoques toi-même.~
+@168 = ~Et même celle-là serait préférable à la tienne, ma fille. Maintenant, laisse-moi tranquille.~
+
+//Eldoth
+// ------
+@169  = ~Par Sunie ! Es-tu capable de composer ne serait-ce qu'une seule chanson qui ne se termine pas par la ruine ou... ou la perversité de toutes les personnes impliquées ?~
+@170  = ~Pardonnez-moi si j'ai offensé votre sensibilité religieuse, ma chère. Mon art a toujours été inspiré par la vie et l'expérience... plutôt que par l'idéalisme et les rêves insensés.~
+@171  = ~Alors je ne peux m'empêcher de plaindre la vie que tu as dû mener.~
+@172  = ~Comme c'est très gentil de votre part. Mais j'ai appris à ne jamais m'embêter avec une Sunite. À moins, bien sûr, qu’elle soit dotée d’une moralité plus souple et plus pragmatique que la vôtre.~
+@173  = ~As-tu toujours été aussi haineux, Eldoth ?~
+@174  = ~Cela dépend entièrement de la façon dont on définit la « haine », ma chère. Si c'est simplement l'inverse de votre conception sunite de l'amour, oisive, fleurie, sentimentale et trop romancée, alors, oui... Je suppose que j'ai toujours été aussi haineux.~
+@175  = ~Si vous souhaitez vous joindre à moi dans la réalité à un moment donné, cependant, vous pourriez en décider autrement.~
+@176  = ~Notre conception de l'amour est bien plus nuancée que cela, misérable, même si j'imagine que tout te semblerait identique.~
+@177  = ~En effet. Emmenez votre juste fureur ailleurs, ma fille.~
+@178  = ~Ma chère, vous êtes vraiment trop belle pour vous cacher sous cette encombrante armure.~
+@179  = ~Quel que soit l'affront que tu comptes me faire ensuite, barde, je ne suis pas intéressée.~
+@180  = ~Une telle suspicion ne vous sied pas, Dame Isra. Je voulais simplement suggérer que votre beauté serait bien mieux exposée comme joyau de la couronne du harem d'un roi que sur un champ de bataille sanglant. Toutes les filles ont des fantasmes enfantins de temps en temps, mais la plupart des femmes s'en lassent.~
+@181  = ~Si ce sont les mots mielleux que tu utilises pour attirer les jeunes femmes, ta technique a plutôt mal tourné ces derniers temps.~
+@182  = ~Même si je suis réticent à vous décevoir, j'ai bien peur de préférer les filles des paladins... pas les paladines elles-mêmes. ~
+@183  = ~Peut-être devrais-je te rappeler qu'il ne faudrait que très peu d'efforts pour terminer ce que le seigneur Piergeiron a commencé.~
+@184  = ~Ah, bien sûr. Toujours le recours à la violence. Très bien, ma Dame, Je vous laisse à vos petites épées... faites-moi savoir si vous êtes curieuse de jouer avec une vraie.~
+@185  = ~Eldoth... un mot à part, si tu le souhaites.~
+@186  = ~Madame, même si je suis sûr que vous me prouveriez votre agréable compagnie, je crains que mon cœur ne soit dévoué à quelqu’un d’autre...~
+@187  = ~Oh, tais-toi. Je n’ai que faire de ta méchanceté et tes tromperies, barde. Sache que si tu la touches, je te tuerai moi-même.~
+@188  = ~Ma chère...~
+@189  = ~Je ne t'ai pas dit de parler. Pour l’instant, je ne peux qu’attendre et prier pour qu’elle reprenne ses esprits en son temps, mais si jamais ton...affection menace son bien-être plus que ta mort prématurée, au nom de Sunie, je ne resterai pas les bras croisés.~
+@190  = ~N'est-ce pas ? Eh bien, continuez à bafouiller, ma Dame. Après tout, j'apprécie tellement la vision rageuse et impuissante d'un paladin.~
+@191  = ~Alors tu ferais mieux de t'assurer qu'elle reste impuissante.~
+
+// Faldorn
+// -------
+@192  = ~Isra, j'en ai marre de te voir pleurnicher à chaque fois que <CHARNAME> renonce à l'une de tes précieuses auberges pour la nuit. Ton obsession pour les pièges de la civilisation me rend malade.~
+@193  = ~Je ne pleurniche pas, druide.~
+@194  = ~C'est presque ça, femme. Peuh ! Tu dirais probablement que la musique est attrayante, ou quelque chose comme ça de pourrie. Si tu te souciais vraiment de la beauté, tu consacrerais davantage d’efforts à protéger la nature, et non les œuvres insignifiantes de l’humanité.~
+@195  = ~Faldorn, ça suffit. J'ai déjà bien peu de patience pour toi. Ne me pousse pas à bout.~
+@196  = ~Grrr ! De toute façon, tu n'en vaux pas la peine.~
+
+// Garrick 
+// -------
+@197  = ~Où as-tu appris à jouer comme ça, Garrick ? Ta technique est excellente.~
+@198  = ~Le pensez-vous vraiment, ma Dame ? Merci. J'ai appris à Berdusk, mais cela fait un moment que je n'ai pas eu de formation adéquate. Est-ce que, euh, vous jouez un peu ?~
+@199  = ~Très mal, j'en ai bien peur. J'ai été instruite quand j'étais enfant, mais je n'ai jamais été capable de mettre correctement la théorie en pratique.~
+@200  = ~Vous savez, peut-être, euh... peut-être que vous auriez plus de chance si vous réessayiez ? Je pourrais vous donner quelques conseils. Si vous souhaitez, bien sûr.~
+@201  = ~*sourire* Ça devrait me plaire, je pense.~
+@202  = ~Vous le feriez ? Je veux dire, c'est génial. J'aurai juste besoin d'un peu de temps pour me préparer.~
+@203  = ~Dame Isra ! Je, euh, je voulais, eh bien...~
+@204  = ~*sourire* Vraiment, je ne peux pas être aussi intimidante.~
+@205  = ~Quoi ? Non! Non, vous n'êtes pas du tout effrayante ! Je veux dire, je suis sûr que vous l'êtes pour vos ennemis, tout à fait, mais, euh...~
+@206  = ~Qu'est-ce qu'il y a, Garrick ?~
+@207  = ~Je, euh, eh bien, cette chanson dont vous essayiez de vous souvenir l'autre jour... euh...~
+@208  = ~Si je l'ai gâchée à ce point, je ne serai pas fâché que tu me le dises.~
+@209  = ~Eh bien... euh, je ne dirais pas exactement *gâchée*, mais... j'ai enfin compris ce que c'était maintenant ! Donc, si vous vouliez, vous savez, j'aimerais l'entendre...~
+@210  = ~...jouée correctement ?~
+@211  = ~Non, ne grimacez pas ainsi. Franchement, j'adorerais ça.~
+@212  = ~Oh. D'accord génial. Laisse-moi juste m'assurer que ce truc est bien accordé d'abord...~
+
+// Imoen
+// -----
+@213  = ~Penses-tu que tu pourrais m'apprendre ce truc que tu fais avec tes cheveux, Izzy ?~
+@214  = ~Ce soir, certainement, si nous avons le temps. Même si je ne suis pas entièrement convaincue que tu aies la patience nécessaire pour cela.~
+@215  = ~Eh... Je suppose que ça a l'air un peu compliqué. Et mes cheveux ne sont peut-être pas assez longs pour ça...~
+@216  = ~Cela ne devrait faire aucune différence. Bien qu'il y ait un certain nombre d'autres choses intéressantes que nous pourrions faire avec pour les garder hors de ton visage.~
+@217  = ~Hé. Tu veux dire que tu ne les aimes pas tel quel ?~
+@218  = ~Je détesterais voir un ennemi s'en emparer un jour.~
+@219  = ~Oh. Oui, je suppose que tu as raison.~
+@220  = ~Imoen, tu penses vraiment qu'il est sage de jouer avec ces parchemins ? Je ne savais pas que tu avais reçu la moindre formation en magie.~
+@221  = ~Eh bien... je ne le fais pas. Pas vraiment. Mais bon, je ne t'ai pas encore transformée en grenouille ou quelque chose comme ça, n'est-ce pas ?~
+@222  = ~Ce n'est pas exactement le sujet.~
+@223  = ~ Je suis heureuse de te voir t'intéresser à autre chose que le contenu des poches des autres...~
+@224  = ~Allez, Isra. Tout ira bien.~
+@225  = ~Je l'espère certainement.~
+@226  = ~Tu sais, Izzy, J'aime les bons contes de bardes autant que n'importe quelle autre fille, mais quand je t'ai demandé une histoire l'autre soir, j'en voulais une à toi.~
+@227  = ~Les histoires de bardes sont bien plus intéressants, je te l'assure, même s'il peut être difficile de distinguer les faits des embellissements.~
+@228  = ~Mais tu es un paladin de Sunie ! Tu dois avoir *quelques* anecdotes amusantes à partager !~
+@229  = ~Imoen, il y a des questions qu'il est bon de poser ou non. Tu devrais peut-être apprendre à les différencier.~
+@230  = ~Oh, allez, pas de demoiselles en détresse ? Pas de beaux princes pour te faire tomber à la renverse ? Oh, je sais, une histoire d'amour interdite avec un sorcier maléfique ou quelque chose comme ça...~
+@231  = ~Pas Edwin, par contre, parce que c'est juste... beurk.~
+@232  = ~Pas Xzar, par contre, parce que c'est juste... beurk.~
+@233  = ~*rire* Sunie l'interdit ! Non, Imoen, pas de sorciers, et il n'y a pas de monarchie en Amn. Quant aux demoiselles en détresse... la chose la plus proche que je sois arrivé à faire était sans doute d'en être une, et cette histoire est beaucoup moins intéressante et plus embarrassante qu'on pourrait le penser.~
+@234  = ~Pas de dragons ?~
+@235  = ~Une simple bêtise adolescente banale, et ce n'est pas une histoire que je souhaite répéter.~
+@236  = ~Rabat-joie.~
+
+//Jaheira
+// -------
+@237  = ~Ce khôl de Mulhorande que tu affectionnes tant commence à couler, Isra. Tu devrais peut-être reconsidérer tes habitudes sur la route.~
+@238  = ~Je...oh, c'est vrai. Merci. Il me semble qu'il va falloir trouver quelque chose de mieux adapté à ce climat nordique.~
+@239  = ~Tu ferais mieux de consacrer moins de temps et d'énergie à ton apparence et plus à ton escrime.~
+@240  = ~Je suis parfaitement capable de faire les deux, ma Dame.~
+@241  = ~Hum. Ne me parle pas sur ce ton, mon enfant...~
+@242  = ~Avec tout mon respect, Jaheira, je ne suis *pas* une enfant, et tu ne me traiteras pas comme tel. Si tu trouves sérieusement à redire sur mes compétences, n'hésite pas à me le signaler. Cependant, mes choix personnels ne te regardent pas, très franchement. Sommes-nous comprises ?~
+@243  = ~Tout à fait. J'espère seulement que tu te souviendras de ce moment où tu constateras inévitablement que d'autres agissent à l'encontre de tes propres désirs, dame chevalier.~
+@244  = ~Dame Jaheira, ce ragoût que tu as préparé l'autre soir...~
+@245  = ~Juste "Jaheira", mon enfant. Je n’ai pas l'habitude des atours de la noblesse.~
+@246  = ~Comme tu le souhaites. Mais je voulais dire que ton ragoût d'hier soir était vraiment délicieux. As-tu une recette pour cela ?~
+@247  = ~Je n'en ai pas. Et je ne t'en confierais pas une si j'en avais. Le niveau de précision et de connaissance des traditions forestières nécessaire pour éviter de s'empoisonner...~
+@248  = ~As-tu besoin de soins, Isra ? Tu sembles soudain défaillir.~
+@249  = ~Je vais... bien. Je ne suis plus sûre d'aimer l'idée que tu cuisines à nouveau quelque chose, mais sinon, je vais... tout à fait bien.~
+@250  = ~Hum. Ne sois pas ridicule. Mais peut-être serait-il sage de s'en tenir aux épices calishites que tu affectionnes.~
+@251  = ~Oui... oui, j'ose dire que ce serait mieux.~
+@252  = ~Isra, es-tu souffrante ? Tu as l'air étrangement décontenancée.~
+@253  = ~Pardonne-moi, j'ai vu quelque chose dans les broussailles là-bas il y a un instant. C'était... absolument répugnant.~
+@254  = ~Cette région est connue pour ses diverses espèces de rongeurs. Cependant, il semble s'être enfui maintenant.~
+@255  = ~Oui, et mes yeux se réjouissent de ce répit.~
+@256  = ~Hmph. La nature n’existe pas simplement pour servir tes goûts esthétiques, mon enfant. Pour tout ce que tu trouves beau dans la forêt, il y aura autre chose que tu considéreras comme hideux à la place.~
+@257  = ~Je t'assure, ma Dame, que c'est clair pour moi.~
+
+// Kagain
+// ------
+@258  = ~Tu es un peu mondaine pour quelqu'un de ton ordre, n'est-ce pas ? Tu aimes tes parfums raffinés et autres.~
+@259  = ~Dans une certaine mesure, peut-être. Dois-je prétendre approuver de telles choses et ensuite refuser de les fréquenter ? Ce serait hypocrite.~
+@260  = ~Hé, hé, es-tu sûre que tu n'es pas une adepte de Waukyne, ma fille ?~
+@261  = ~Tout à fait.~
+@262  = ~Avant, en travaillant avec l'un d'entre vous, vous saviez au moins que l'argent était à l'abri des foutues filles idiotes.~
+@263  = ~Je t'assure, je n'ai dépensé que l'argent que j'avais apporté avec moi. Même si j’ose dire que tu n’achèterais même pas de nourriture si tu avais le choix.~
+@264  = ~Oui, si je pouvais l'éviter, je ne peux pas dire que je le ferais.~
+@265  = ~Pour quelqu'un qui est si obsédé par l'argent, Kagain, tu sembles rarement enclin à le dépenser. Je ne peux pas dire que je le comprenne.~
+@266  = ~Est-ce que tu vas m'amniser maintenant, gamine? L'or ne vaut que par sa valeur, si on le dépense avec toi.~
+@267  = ~Je n'ai jamais été terriblement impressionnée par l'extravagance Amniene, non, mais ton avarice rend même cela attrayant en comparaison. La fausse charité reste au moins de la charité.~
+@268  = ~Tu es une fille riche, n'est-ce pas ? Tu es née riche, tu risques de mourir riche... et plus tôt que tu ne le souhaiterais, si tu n'arrêtes pas de rabâcher.~
+@269  = ~... Il existe différents types de richesse, Kagain, et différents types de pauvreté. Quel que soit le vide qui se cache dans ton âme, je doute fort que tout l’argent de l’Amn puisse le combler.~
+@270  = ~Hé hé, pas de l'Amn, peut-être, mais nous pouvons voir un peu plus grand que ça, n'est-ce pas ?~
+
+// Khalid
+// ------
+@271  = ~Cette chanson que tu fredonnais, Isra... ça ressemblait à quelque chose que j'ai connu autrefois pendant mon enfance.~
+@272  = ~À Calimshan ? C’est peut-être le cas. Ma famille est Amniene depuis des générations, mais nous sommes encore assez traditionnels.~
+@273  = ~Ca p-peut être une m-malédiction autant qu'une b-bénédiction.~
+@274  = ~Oui... c'est possible. Je suppose que Calimshan ne te manque pas trop ?~
+@275  = ~Il ne me manque en rien. Mais tu es plus jeune... et loin de chez toi pour la première fois, je crois.~
+@276  = ~Très loin d'Amn, oui. Pour être tout à fait honnête, cependant, je dois admettre que Crimmor devenait de plus en plus... étouffante.~
+@277  = ~É-étouffante ? De quelle façon ?~
+@278  = ~'C'est une ville merveilleuse, certainement... l'une des plus agréables de l'Amn, mais une telle splendeur engendre parfois de la suffisance.~
+@279  = ~Je vois. L-la suffisance p-peut être aussi dangereuse que n'importe quel mal plus évident, p-parfois.~
+@280  = ~Les familles nobles de Crimmor laissent rarement les pauvres mourir de faim dans les rues, mais elles ne voient parfois pas au-delà de leurs propres frontières. Honnêtement, je préférerais ne pas dire de mal d'elles.~
+@281  = ~Comme tu dis, Isra. M-mais nous avons assez tardé... p-peut-être devrions-nous rattraper les autres.~
+@282  = ~Khalid, pourrais-tu attendre un instant ? Je voulais voir... oh, oui. J'aurais dû m'attendre à un tel bleu.~
+@283  = ~Si ça pique encore, je suis c-certain que Jaheira serait d'accord pour y jeter un coup d'œil.~
+@284  = ~Si ça pique toujours, p-peut-être devrais-tu demander à un c-clerc de l'examiner.~
+@285  = ~Et gâcher un sort à cause de ma propre bêtise ? Non, je peux me débrouiller.~
+@286  = ~Nos séances d'entraînement ne sont pas vraiment nécessaires. On a déjà assez de c-combat comme ça sans avoir besoin d'exercices supplémentaires.~
+@287  = ~J'apprécie la routine. Et je préférerais de loin découvrir que je suis devenue négligente *en dehors* du combat plutôt que pendant.~
+@288  = ~Bien sûr, si tu préfères arrêter, je ne t'y obligerai certainement pas.~
+@289  = ~Non, je suis prêt à continuer ... tant que tu acceptes de prendre soin de toi par la suite. Tu es trop fière pour ton propre bien-être, Isra.~
+@290  = ~*sourire* Je pense que je peux accepter ces conditions, Khalid. Merci.~
+@291  = ~Je dois avouer, Khalid, que je n'ai jamais entendu parler d'un couple marié partant en quête ensemble. Même après avoir voyagé avec toi pendant un certain temps, le concept m'est encore... quelque peu étranger.~
+@292  = ~C'est c-surprenant. J'aurais pensé que c-de telles choses étaient c-courantes chez les S-Sunites.~
+@293  = ~Parmi les prêtres, peut-être. Leurs habitudes peuvent parfois changer avec leur humeur, mais parmi les paladins... Je n'ai jamais vu ça auparavant, du moins.~
+@294  = ~Nous préférons garder les objets de notre dévotion à l'abri du danger.~
+@295  = ~Et sur un p-piédestal, p-peut-être, pour être aimé de loin ?~
+@296  = ~Je vois que tu n'aimes pas cette idée.~
+@297  = ~Il existe une chose telle que d'être t-trop romantique pour son propre bien, Isra. Si vous jetez délibérément votre vœu sur quelqu'un d'inaccessible, vous connaîtrez bien des chagrins d'amour dans votre vie.~
+@298  = ~Peu d'entre nous pratiquent exclusivement l'amour courtois, je l'admets, même si c'est certainement plus bienveillant que l'époux laissé à l'abandon au château, pour ainsi dire.~
+@299  = ~Et pourtant, tu n’es pas d'accord avec l'idée de parcourir la route en couple.~
+@300  = ~Je ne peux pas imaginer que ce ne soit pas... terrifiant, vraiment. Si je peux me permettre, comment peux-tus supporter l'incertitude de tout cela ?~
+@301  = ~Je fais confiance à Jaheira pour prendre soin d'elle-même, et elle fait de même pour moi. Qu'est-ce que l'amour sans confiance mutuelle ?~
+@302  = ~La confiance mutuelle... il y a peut-être une part de vérité là-dedans, même si le concept me laisse perplexe. Je ne veux pas mettre en doute la sincérité de ton attachement, bien sûr.~
+@303  = ~*rire* Je n'aurais jamais cru que tu le ferais. Mais allons-y, passons à autre chose.~
+
+//Kivan
+// -----
+@304  = ~Votre attention se tourne bien trop souvent vers moi, Isra. Il vaudrait mieux qu'elle reste sur la route.~
+@305  = ~Peut-être, mais on m'a toujours appris que connaître ses alliés peut s'avérer aussi important au combat que connaître ses ennemis.~
+@306  = ~Hmm.~
+@307  = ~Il est parfois extrêmement difficile de vous parler, Kivan.~
+@308  = ~Oui, on me l'a déjà dit.~
+@309  = ~J'ai l'esprit lourd en ce moment, Isra, et toute tentative de votre part pour l'alléger ne ferait que l'alourdir davantage. S'il vous plaît, laissez-moi tranquille.~
+@310  = ~Je... je vois. Si c'est ce que vous souhaitez.~
+@311  = ~Est-ce que tous les chevaliers de votre ordre vous ressemblent tous, Isra ?~
+@312  = ~Que voulez-vous dire ?~
+@313  = ~Vous êtes amoureuse de l'amour lui-même, mon amie, et je vous admire pour ça. Mais vous êtes encore très jeune.~
+@314  = ~... Je vois.~
+@315  = ~Certains membres de mon ordre... ont subi des pertes comme la vôtre, Kivan. Nous avons même plusieurs histoires de chevaliers d'autres confessions se consacrant à la Dame aux Cheveux de Feu après... après une telle tragédie. C'est une chose rare, mais cela arrive parfois.~
+@316  = ~Peut-être que cela répond à l'esprit de votre question, si ce n'est par des mots.~
+@317  = ~Je ne vois pas non plus comment cela y répond.~
+@318  = ~Kivan, je ne suis pas si jeune que ça pour ne pas reconnaître que des choses terribles arrivent dans ce monde. Aucun de nous ne l'est, mais le réconfort peut se trouver dans des choses meilleures que la vengeance.~
+@319  = ~Et pour chaque personne qui trouve du réconfort, combien tombent à la place ?~
+@320  = ~Je... vraiment, je ne saurais l'affirmer avec certitude.~
+@321  = ~Cela ne me surprend pas.~
+@322  = ~C'est une route cruelle, Kivan, avec rien d'autre que l'obscurité à son extrémité.~
+@323  = ~C'est la route que j'ai choisie, et je ne m'en détournerai pas.~
+@324  = ~Non, il y a encore quelque chose qui cloche dans ta position--~
+@325  = ~... Oh. Oh, mon Dieu.~
+@326  = ~Votre offre était généreuse, mais le maniement de l'arc n'est... pas vraiment ma vocation, j'en ai bien peur.~
+@327  = ~L'habileté au tir s'acquiert rarement du jour au lendemain, ce que vous savez aussi bien que moi. Je suis surpris que votre ordre ne vous ait pas appris le tir à l'arc.~
+@328  = ~Mon père a essayé une fois, il y a des années. Je devrais me considérer chanceuse de ne pas m'être tiré une flèche dans la main. Après cette débâcle, ce n'était plus vraiment une priorité, même avant ma formation officielle.~
+@329  = ~Vous ne devriez pas perdre votre temps là-dessus, vraiment. Même si je n'avais pas autant de chances de toucher un ami qu'un ennemi, je doute que je me sentirais un jour pleinement à l'aise avec un arc.~
+@330  = ~C'est une compétence inestimable, et elle vaut bien le temps qu'il faut pour l'apprendre.~
+@331  = ~S'il vous plaît, Kivan, voudriez-vous enfin oublier cette idée folle ?~
+@332  = ~Oui, si c'est ce que vous souhaitez.~
+
+// Minsc
+// -----
+@333  = ~Amie Isra ! Bouh et moi nous demandions quelque chose.~
+@334  = ~Qu'est-ce qu'il y a, Minsc ?~
+@335  = ~Tu es très jolie, pour une guerrière. Bouh en a rarement vu d'aussi jolies.~
+@336  = ~*rires* Merci.~
+@337  = ~Et tu es très courageuse, oh, vraiment très courageuse ! Le mal se recroqueville lorsque tu lèves ton puissant bras armé vers leurs vilains visages.~
+@338  = ~Minsc se demande cependant si la jolie dame ne devrait pas rester derrière lui au combat. Il n'est pas prudent pour les femmes d'être en première ligne, surtout celles qui sont aussi jolies qu'Isra !~
+@339  = ~Tu me flattes, mon ami, mais je peux me débrouiller. Vraiment.~
+@340  = ~Eh bien, si tu es sûre. Peut-être devrais-tu quand même te tenir un peu plus près de moi sur le terrain. Nous ne voulons pas que tu sois blessée !~
+@341  = ~*rires* Mes remerciements, Minsc. Je garderai cela à l'esprit.~
+@342  = ~Bouh veut te dire qu'il approuve ton zèle à combattre les forces du mal et qu'il est heureux de t'avoir à ses côtés.~
+@343  = ~Mais Isra, qu'est-ce que le « zèle » exactement ? Bouh ne veut pas le dire et Minsc est perplexe.~
+@344  = ~La passion, Minsc. La passion à l'état pur. Dis-moi, que penses-tu de la perspective d'éradiquer le mal de ce monde ?~
+@345  = ~C'est la tâche la plus importante de toutes ! Il ne faut pas laisser le mal propager sa corruption davantage, et il faut le piétiner et l'écraser horriblement sous nos talons !~
+@346  = ~Oui, et ce que tu ressens en ce moment, Minsc... *ça*, c'est du zèle.~
+@347  = ~Ah ! Tu vois, Bouh, c'était si difficile ?~
+@348  = ~Minsc est d'accord avec l'analyse de Bouh. L'ami Isra est vraiment zélé dans la lutte contre les forces du mal !~
+@349  = ~Tout comme toi, mon ami.~
+
+// Montaron 
+// --------
+@350  = ~Je n'apprécie guère l'éclat mercenaire dans tes yeux, Montaron.~
+@351  = ~Vraiment ? Je me dis que ton armure vaut peut-être plus que je ne le pensais.~
+@352  = ~Vraiment.~
+@353  = ~Oui, ton armure vaut un prix exorbitant ces jours-ci, et tu sembles être alourdie par des bijoux... Il se pourrait même que la fille vaille plus vivante que morte. Je n'ai pas encore décidé de cette dernière partie.~
+@354  = ~Donne-moi une seule raison de t’abattre, voleur, et je te promets que je la prendrai.~
+@355  = ~Peut-être morte, alors. J'imagine que je peux attendre qu'une flèche perdue te prenne en premier.~
+@356  = ~Tu es un peu plus libre avec tes affections que la plupart des gens, je pense.~
+@357  = ~Je t'invite à porter tes commentaires et tes regards obscènes ailleurs, voleur.~
+@358  = ~Mes commentaires, oui, mais mes yeux restent là où ils sont. J'ai gagné un joli pactole dans les tavernes en pariant sur jusqu'où tu irais avec celui qui te plairait.~
+@359  = ~C'est absolument révoltant.~
+@360  = ~Peut-être, mais c'est la seule fois où tu vaux la peine d'être là.~
+@361  = ~Tu ne peux vraiment pas t'empêcher de transformer tout ce qui est juste dans ce monde en une ignoble parodie de lui-même, n'est-ce pas ?~
+@362  = ~C'est un talent, j'imagine.~
+
+// Quayle
+// ------
+@363  = ~Dis, Isra. Je vois que depuis le temps que nous avons passé en compagnie l'un de l'autre, j'ai déjà commencé à avoir un impact positif sur toi.~
+@364  = ~Par les royaumes, de quoi parles-tu Quayle ?~
+@365  = ~Eh bien, tu ne fais plus autant de bêtises avec tes cheveux qu'avant. C'est une belle amélioration.~
+@366  = ~... A moins que tu ne sois responsable du manque de temps récemment...~
+@367  = ~Tu sais, tu as vraiment de la chance que je sois là. Je suis largement, et à juste titre, bien sûr – considéré comme l'une des personnes les plus séduisantes de Féérune, et je t'assure que paraître aussi beau n'est pas facile ! C'est pourquoi, je pourrais te fournir de nombreux conseils de beauté ! Après tout, rien ne vaut l'apprentissage des meilleurs.~
+@368  = ~Pourrais-tu s'il te plaît... partir ?~
+@369  = ~Je vois que je t'ai submergé par ma beauté. J'ai entendu dire que cela arrive parfois aux sunites.~
+
+// Safana
+// ------
+@370  = ~Je dois dire, chérie, Je suis vraiment plutôt impressionnée.~
+@371  = ~Par les Royaumes, qu'est-ce que tu fais, Safana ? Pose ça tout de suite !~
+@372  = ~Dans un instant, chérie. Je suis presque sûre de n'avoir jamais vu de produits de cette qualité depuis que j'ai quitté Calimshan. J'aurai peut-être besoin de t'emprunter ça un jour. Ça ne te dérangerait pas, n'est-ce pas ?~
+@373  = ~Ça me dérangerait trés certainement.~
+@374  = ~Dommage. Je ne savais pas que l'église de Sunie était aussi bien approvisionnée. Je devrais peut-être envisager de me convertir un jour.~
+@375  = ~Safana, tu as environ trois secondes pour sortir de mes sacs...~
+@376  = ~Oh là là, c'est bien ce que je crois ? Ça doit être...~
+@377  = ~Aïe ! Très bien, très bien. Tu peux récupérer ton précieux équipement.~
+@378  = ~Si je trouve quelque chose qui manque--~
+@379  = ~Ohh, je faisais juste du lèche-vitrine, chérie. Promis.~
+@380  = ~Était-ce vraiment nécessaire, Safana ?~
+@381  = ~Ne fais pas l'hypocrite, chérie. Ou devrais-je plutôt dire « mauvaise perdante » ? Tu lui faisais presque les yeux doux.~
+@382  = ~Il était certes beau gosse, mais ce n'est ni le moment ni l'endroit pour de telles choses. J'espère que tu lui as au moins dit adieu comme il faut.~
+@383  = ~Ohh, d'une certaine manière, je suppose.~
+@384  = ~... Tu l'as volé, n'est-ce pas ?~
+@385  = ~Bien sûr que oui. Combien d'hommes continuent de se laisser prendre à tes jeux manipulateurs...~
+@386  = ~*soupir* Parfois, je pense que tu ne m'apprécies pas beaucoup, chérie.~
+@387  = ~En fait, non. Je devrais penser qu'il est désormais évident que je te trouve complètement répugnante. Quoi que tu lui aies pris, Safana, je veux lui rendre. Maintenant.~
+@388  = ~Si tu insistes... tu sais, tu n'es vraiment plus drôle du tout. Si ça peut aider, je te laisse le prochain pour toi.~
+@389  = ~Oh, n'aie pas l'air si outrée. Maintenant, pourquoi ne sois-tu pas sage et ne rends-tu pas les objets de valeur volés au pauvre garçon ? J'aimerais vraiment prendre mon petit-déjeuner en paix.~
+@390  = ~Isra, ma chérie, ça fait une éternité que tu ne parles plus la langue calishite, n'est-ce pas ? Cet accent est absolument atroce, même pour une jeune provinciale Amniene.~
+@391  = ~Quelle délicatesse !~
+@392  = ~Beaucoup plus délicat que ce que tu viens de dire. Au fait, qui étaient tes ancêtres, les marins de Memnon ?~
+@393  = ~Les seigneurs de guerre de Calimport, à ma connaissance. J'imagine que ma diction n'est pas tout à fait celle à laquelle tu es habituée.~
+@394  = ~Eh bien, peu importe. J'ai certainement entendu pire. Mais, il y avait ce fringant voyou que je connaissais à Calimport... Je ne peux pas dire que j'ai compris plus d'un mot sur trois de ce qu'il disait.~
+@395  = ~Bien sûr, mon père l'a finalement fait pendre.~
+@396  = ~Tu n'as pas l'air très triste à ce sujet.~
+@397  = ~Il a fait ses choix. J'ai fait les miens.~
+@398  = ~Oui, c'est vrai.~
+@399  = ~Soudainement, si critique. Vraiment, chérie, ce froncement de sourcils ne te rend absolument pas attirante. Cela doit sûrement être un péché, non ?~
+@400  = ~Parfois, je ne sais même pas pourquoi je prends la peine de te parler.~
+@401  = ~Une question que je me suis posée plus d'une fois, je t'assure.~
+
+// Shar-Teel ici
+// ---------
+@402  = ~Tu es une honte, femme. Tu es forte et habile, et pourtant tu te laisses enfermer dans les codes idiots que les hommes ont écrits.~
+@403  = ~Ne vois-tu pas qu'ils ont moins d'estime pour toi ? Ne cherchent-ils pas toujours à te protéger quand tu combats à leurs côtés, comme si tu étais une enfant faible et stupide ? Bah !~
+@404  = ~... Pas plus qu'eux.~
+@405  = ~Si tu en savais la moitié sur ces codes comme tu le prétends, tu saurais aussi que tu t'aventures en terrain dangereux.~
+@406  = ~Ah ! Je n'ai aucune envie de te combattre, paladin. Je réserve ma fureur à ceux qui la méritent. Un jour, peut-être, tu te réveilleras de ce rêve stupide et tu feras de même.~
+@407  = ~Le jour où je verrai le monde comme toi, Shar-Teel, sera le jour où je me jetterai avec joie sur ma propre épée.~
+@408  = ~Quel geste romantique, ma fille. On verra si tu t'en souviens encore une fois que tes frères bien-aimés t'auront abandonnée à ton sort.~
+@409  = ~Mais il est inutile de te parler pour l'instant. Peut-être te montreras-tu utile une fois adulte.~
+
+// Skie
+// ----
+@410  = ~Isra, est-il courant que les nobles Amniens enseignent à leurs filles comment utiliser les armes ?~
+@411  = ~Pas très courant, ma dame, non. J'ose dire que mon père a rapidement décidé que si j'avais le choix entre apprendre auprès des meilleurs et hanter les tavernes des soldats, il préférerait la première option.~
+@412  = ~*rire* J'aimerais que mon père soit aussi pragmatique.~
+@413  = ~Peut-être, mais il y a un point où l'on peut devenir trop pragmatique.~
+@414  = ~Es-tu bien certaine de ne pas avoir le mal du pays ?~
+@415  = ~Bien sûr que non ! L'aventure, la route... c'est la vie dont j'ai toujours rêvée !~
+@416  = ~C'est aussi une vie où tu es... mal préparée Dame Écudargent. Tu pourrais être tuée. N'importe lequel d'entre nous pourrait l'être.~
+@417  = ~Je le sais, Isra. Et j'en ai assez qu'on me dise de rentrer chez moi et d'être une vraie dame, alors arrêtez. C'est ma vie, et j'en ai assez de la vivre comme tout le monde me le dit !~
+@418  = ~Très bien, alors. Comme tu veux.~
+@419  = ~Puis-je te parler un instant, ma dame ? En privé ?~
+@420  = ~S'il s'agit du parfum que j'ai emprunté...~
+@421  = ~Quoi ? Oh non. Bien sûr que non.~
+@422  = ~Tu es... jeune à certains égards. Plus jeune que tu ne le penses, j'imagine. Vraiment, je détesterais te voir en avoir un qui te hantera pour le reste de ta vie.~
+@423  = ~Quoi... de quoi parlez-vous ?~
+@424  = ~Eldoth Kron.~
+@425  = ~Toi aussi, Isra ? Mais toi... tu es censé adorer et servir l'amour ! Pourquoi essaies-tu de nous séparer ?~
+@426  = ~J'ai prêté serment à Sunie, oui.  pas Eldoth. Je serais très surprise d'apprendre qu'il sert n'importe qui sauf lui-même.~
+@427  = ~C'est un *serpent*, Skie. Je ne suis pas certaine d'avoir jamais entendu un mot de sa bouche qui ne soit pas faux. Quoi qu'il t'ait dit pour que tu l'aimes autant...~
+@428  = ~Vous ne savez pas de quoi vous parlez ! Il m'aime.~
+@429  = ~Non, ce n'est pas le cas. Il n'y a pas de place pour l'amour dans ce... cœur de cette bête. Si tu ne prêtes aucune attention à la façon dont il te traite, alors fais au moins attention à la façon dont il traite les autres autour de lui.~
+@430  = ~Tu es une femme belle, gentille et intelligente... tu mérites mieux que ça... cette parodie d'amour.~
+@431  = ~Vous... vous êtes comme tous les autres ! Pourquoi ne pouvez-vous pas tous nous laisser tranquilles !?~
+@432  = ~*soupir* Si tout le monde te dit que tu as tort, Skie, tu devrais peut-être l'écouter.~
+
+//Tiax
+// ----
+@433  = ~Quand Tiax régnera sur tout, paladin, tu seras l'une de ses épouses !~
+@434  = ~... Je ne pense pas. L'idée même de passer un moment avec toi me donne la nausée.~
+@435  = ~Bien ! Tiax le beau n'a pas besoin d’épouse ! Il n'a besoin que de lui-même !~
+@436  = ~Je vois. As-tu déjà eu une relation sérieuse dans ta vie, Tiax ? Vraiment ?~
+@437  = ~Tiax est son meilleur ami, son confident et son amant ! Qui aurait besoin de quelqu'un d'autre que le magnifique destructeur de mondes ?~
+@438  = ~Je ne suis pas vraiment sûre de vouloir y réfléchir.~
+
+// Viconia
+// -------
+@439  = ~J'ai remarqué combien souvent ton regard s'attarde sur moi, Jalil. L'attrait de l'interdit te tente-t-il, toi aussi ?~
+@440  = ~Ne te flatte pas.~
+@441  = ~Tu sursautes au son de ma voix comme un enfant lâche. *rires* Mais peut-être te surprends-tu effectivement à entretenir des idées qui ne te plaisent pas outre mesure...le miroir obscur est une perspective séduisante, n'est-ce pas ?~
+@442  = ~... Tu me *révoltes*, Sharite.~
+@443  = ~Je peux tolérer ton existence pour le moment, mais si jamais tu évoques à nouveau ta foi abjecte en ma présence, la paix entre nous sera rompue. Sommes-nous comprises ?~
+@444  = ~Quelle attitude défensive, rivvil. On pourrait penser que ta foi sûre résisterait à un examen minutieux, mais...peut-être pas. Je te laisse tranquille.~
+@445  = ~Ne me touche pas, Sharite.~
+@446  = ~*rire* Je pense que tu te viderais volontiers de ton sang avant d'accepter mon aide.~
+@447  = ~Avec plaisir.~
+@448  = ~Comme tu veux, Jalil. Un enfant moralisateur de moins au monde ne ferait de mal à personne.~
+
+//Xan
+// ---
+@449  = ~Je n'arrive pas à décider si vous êtes folle ou simplement naïve.~
+@450  = ~Vous reflétez une mauvaise image de votre famille, Xan, si telle est votre compréhension de la courtoisie.~
+@451  = ~Ce ne serait pas la première fois.~
+@452  = ~Vous êtes une jolie femme, je suppose, pour une humaine. Du moins, j'espère que c'est le cas, puisque vous passez la moitié de la matinée à vous toiletter...~
+@453  = ~... Vous exagérez sûrement.~
+@454  = ~Quelle différence cela fait-il ? Et puis vous vous précipitez avec tant d'empressement pour vous faire tuer... c'est surprenant que vous n'ayez pas déjà été défigurée. Comment quelqu’un qui accorde autant d’importance à son apparence peut-il prendre un tel risque, cela me dépasse.~
+@455  = ~... J'apprécie aussi ma vie. Dois-je me recroqueviller devant le danger simplement pour le préserver ?~
+@456  = ~Si vous étiez intelligente, vous le feriez.~
+@457  = ~Il semblerait que nous ayons des conceptions très différentes de l'intelligence.~
+@458  = ~*soupir* La folie.~
+@459  = ~Dîtes-moi, Xan, existe-t-il vraiment une source dans votre ville qui puisse guérir tous les chagrins ? J'en ai entendu parler une ou deux fois.~
+@460  = ~Aucune quantité de magie ne peut guérir tous les chagrins, pas même celui de la Source Chantante. Mais oui, ça existe.~
+@461  = ~Je vois. J'avais toujours pensé que la splendeur légendaire d'Evereska n'était qu'une légende. Peut-être que je me trompais.~
+@462  = ~Quoi que vous ayez entendu, cela n'est probablement rien en comparaison de la vérité.~
+@463  = ~Et pourtant, vous la cacheriez au reste du monde. Cela semble vraiment dommage.~
+@464  = ~Elle serait sans doute déjà pillée si nous ne le faisions pas. N'oubliez pas que Myth Drannor a scellé son destin en ouvrant ses portes aux masses de l'humanité.~
+@465  = ~Peut-être, mais le monde est plus riche grâce à elle.~
+@466  = ~Et mon peuple, plus pauvre. Nous sommes déjà assez pauvres comme ça. Si on en perd encore, il ne nous restera presque plus rien.~
+@467  = ~Mais je sais que je ne vais pas vous convaincre. Je ne sais même pas pourquoi je prends la peine d'essayer.~
+
+// Xzar 
+// ----
+@468  = ~Xzar, est-ce que tu viens vraiment de... manger ça ?~
+@469  = ~Hmm ? Et alors ?~
+@470  = ~Je... excuse-moi...~
+@471  = ~Il n'était mort que depuis quelques jours. Le corps humain est étonnamment résistant à ce genre de choses, tu le constateras.~
+@472  = ~Le tien, peut-être... mais certainement pas le mien.~
+@473  = ~J'ai rêvé de toi la nuit dernière, paladin... ou peut-être de ta déesse. Hmm. Les images aveuglantes s'estompent au réveil, hélas, et il peut être assez dangereux parfois de savoir où une chose commence et où une autre finit.~
+@474  = ~Si tu attends de moi que je sois capable d'interpréter ton charabia, Xzar...~
+@475  = ~Interpréter ? Oh, non, non... ça ne marcherait pas du tout. Un rêve interprété perd toute sa puissance. Je pensais que tout le monde le savait.~
+@476  = ~... Ce n'est pas ce que je voulais dire.~
+@477  = ~*soupir* On ne pense jamais ce qu'on dit. Ou on ne dit jamais ce qu'on pense, peut-être. Du moins, il me semble que non.~
+@478  = ~J'ai remarqué.~
+@479  = ~Dans mon rêve, tu l'as remarqué aussi. Même si je dois dire que tu as remarqué beaucoup de choses que tu ne sembles jamais voir dans le monde éveillé...~
+@480  = ~Xzar, je m'en fiche vraiment.~
+@481  = ~Oh ? C'est dommage.~
+
+// Yeslick
+// -------
+@482  = ~Pour un paladin, Isra, c'est un plaisir de voyager avec toi. Ce serait agréable de ne pas avoir à écouter constamment des discours sur les vertus de l'honneur, du devoir et de la patience, pour changer.~
+@483  = ~... Je ne sais pas si je dois considérer cela comme un compliment.~
+@484  = ~Ah, ma belle, ne le prends pas mal. Tu es une brave fille, avec une bonne tête sur les épaules et un puissant bras d'épée. C'est reposant de ne pas avoir à subir les absurdités typiques des paladins.~
+@485  = ~C'est très peu charitable, Yeslick. Et surprenant. Tu m'as toujours semblé être quelqu'un d'honorable et de dévoué.~
+@486  = ~Tu aurais du mal à trouver un nain plus honorable, à vrai dire, mais les paladins semblent insister sur ces vertus et ça blesse les oreilles dès les premières heures.~
+@487  = ~D'après ma propre expérience, la plupart savent déjà quelles vertus ils choisissent de suivre, et n'ont pas besoin qu'on leur rappelle lesquelles. Ça ne mène jamais à autre chose qu'à des disputes.~
+@488  = ~Je ne connais pas grand-chose aux Sunites, Isra. Serais-tu prête à parler à un vieux nain de la déesse dont tu suis la foi ?~
+@489  = ~Ah, mais par où commencer ? La beauté et l'amour, oui, mais c'est bien plus profond que de simples mots ne pourraient le décrire.~
+@490  = ~Elle est...l'inspiration, je dirais...la source de la passion qui donne un sens à la vie. Derrière chaque acte d'amour, chaque lueur de beauté dans ce monde brisé, on sent son  contact...Vraiment, c'est remarquable qu'elle donne autant et attende si peu en retour ;si ce n'est que nous lui faisions honneur en nous glorifiant de ses dons.~
+@491  = ~*sourire* Si j'étais une meilleure poétesse, pour lui rendre justice.~
+@492  = ~Sois franche, ma fille, on dirait plus qu'elle est plus ton amante que ta déesse ! N'est-ce pas une façon inappropriée de parler de ta divinité ?~
+@493  = ~*rire* Au contraire, mon ami, on attend de nous. « Perdez-vous dans l'amour de Dame aux Cheveux de Feu.» Je serais une piètre servante si je désobéissais à ses ordres.~
+@494  = ~Ça me semble un peu étrange, mais tu sembles bien plus heureuse que la plupart des paladins que ce vieux nain a eu le plaisir douteux de rencontrer. Et ça devrait compter pour quelque chose.~
+@495  = ~Merci, Isra. Je ne sais pas grand-chose sur les dieux humains, mais je suis toujours intéressé par l'apprentissage, et si tu veux bien y consacrer du temps...~
+@496  = ~Très certainement. Et j'avoue que j'en sais un peu moins sur les dieux nains que je ne le voudrais, alors peut-être qu'on pourrait s'en apprendre mutuellement.~
+@497  = ~Ce serait avec plaisir, ma fille. Ce serait avec plaisir.~
